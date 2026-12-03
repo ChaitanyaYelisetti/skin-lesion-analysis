@@ -145,4 +145,4 @@ pip install -r requirements.txt
 - Selvaraju R. et al., *Grad-CAM*, ICCV 2017
 
 ## Author
-**Sai Naga Rajendra Ganji**, B.Tech CSE, Amrita Vishwa Vidyapeetham, Coimbatore · GitHub [@Cryptic281](https://github.com/Cryptic281)
+**Chaitanya Yelisetti**, B.Tech IT, Vignan's Nirula Institute of Technology and Science for Women, Guntur· GitHub [@Cryptic281](https://github.com/Cryptic281)
